@@ -12,8 +12,13 @@ To allow tests to be composed from reusable modules, we implement the logic of p
 
 Finally, **a given Kafka Monitor instance runs on a single physical machine and multiple tests/services can run in one Kafka Monitor instance**. The diagram below demonstrates the relations between services, test and Kafka Monitor instance, as well as how Kafka Monitor interacts with Kafka and user.
 
-![](docs/images/design.pdf)
+<p align="center">
+  <img src="https://github.com/linkedin/kafka-monitor/blob/master/docs/images/design.png" width="500">
+</p>
+
 
 While all services in the same Kafka Monitor instance must run on the same physical machine, we can start multiple Kafka Monitor instances in different clusters that coordinate together to orchestrate a distributed end-to-end test. In the test described by the diagram below, we start two Kafka Monitor instances in two clusters. The first Kafka Monitor instance contains one produce service that produces to Kafka cluster 1. The message is then mirrored from cluster 1 to cluster 2. Finally the consume service in the second Kafka Monitor instance consumes messages from the same topic and report end-to-end latency of this cross-cluster pipeline.
 
-![](docs/images/distributed_test.pdf)
+<p align="center">
+  <img src="https://github.com/linkedin/kafka-monitor/blob/master/docs/images/distributed_test.png" width="500">
+</p>
