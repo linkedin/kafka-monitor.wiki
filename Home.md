@@ -6,5 +6,5 @@ This wiki contains information about the design and usage of Kafka Monitor. Plea
 
 1 [[Motivation]]  
 2 [[Design Overview]]  
-3 [[Service Usage]]  
+3 [[Service Design]]  
 4 [[Future Work]]
