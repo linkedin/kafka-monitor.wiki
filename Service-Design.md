@@ -8,7 +8,7 @@ To measure availability of produce service, ProduceService keeps track of the me
 ## ConsumeService
 ConsumeService consumes messages from a topic. The messages should be produced by ProduceService. Using incremental integers and timestamp provided in the message payload, ConsumeService is able to measure the message loss rate, message duplicated rate, end-to-end latency etc.
 
-ConsumeService has built-in support for old consumer and new consumer. User can run ConsumeService with their choice of consumer and configuration. User can also implement a thin wrapper around their existing consumer implementation that implements interface `com.linkedin.kmf.producer.KMBaseConsumer`, to run ConsumeService with their custom consumer implementation.
+ConsumeService has built-in support for old consumer and new consumer. User can run ConsumeService with their choice of consumer and configuration. User can also implement a thin wrapper around their existing consumer implementation that implements interface `com.linkedin.kmf.consumer.KMBaseConsumer`, to run ConsumeService with their custom consumer implementation.
 
 To measure the message loss rate and message duplicated rate, ProduceService produces messages with integer index in the message payload. This integer index is incremented by 1 for every successful send per partition. ConsumeService reads index from message payload, and compares the index with the last index observed from the same partition, to determine whether there is lost or duplicated message.
 
