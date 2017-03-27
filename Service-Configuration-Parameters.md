@@ -99,7 +99,7 @@
 <td>jetty.port</td><td>Port to be used by the Jetty service.</td><td>int</td><td>8000</td><td></td><td>low</td></tr>
 </tbody></table>
 
-# Default Metrics Reporter Service Config
+# Default Metrics Reporter Service Parameters
 
 <table class="data-table"><tbody>
 <tr>
