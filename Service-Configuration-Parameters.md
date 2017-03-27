@@ -56,7 +56,7 @@
 <td>topic</td><td>Topic to be used by the service.</td><td>string</td><td>kafka-monitor-topic</td><td></td><td>low</td></tr>
 </tbody></table>
 
-# Topic Management Service Config
+# Topic Management Service Parameters
 
 <table class="data-table"><tbody>
 <tr>
