@@ -6,6 +6,7 @@ This wiki contains information about the design and usage of Kafka Monitor. Plea
 
 1. [[Motivation]]  
 2. [[Design Overview]]  
-3. [[Service Overview and Configuration]] 
-4. [[Configuration Parameters]] 
-5. [[Future Work]]
+3. [[Service Overview]] 
+4. [[Service Configuration]] 
+5. [[Configuration Parameters]] 
+6. [[Future Work]]
