@@ -1,4 +1,9 @@
-# Produce Service Configuration Parameters
+
+The most flexible way to start kafka-monitor is to run `kafka-monitor-start.sh` with a config file, which allows you to instantiate multiple Service or App that are already implemented in Kafka Monitor and tune their configs to monitor your clusters. See [here](https://github.com/linkedin/kafka-monitor/blob/master/config/kafka-monitor.properties) for an example config file.
+
+In this section we list the configurations of the Service classes that have been implemented in Kafka Monitor. You can also visit the source code for up-to-date configures of each service (e.g. [ProduceServiceConfig](https://github.com/linkedin/kafka-monitor/blob/master/src/main/java/com/linkedin/kmf/services/ProduceService.java)).
+
+## Produce Service Configuration Parameters
 <table class="data-table"><tbody>
 <tr>
 <th>Name</th>
@@ -30,7 +35,7 @@
 <td>produce.thread.num</td><td>Number of threads that produce service uses to send records.</td><td>int</td><td>5</td><td>[1,...]</td><td>low</td></tr>
 </tbody></table>
 
-# Consume Service Configuration Parameters
+## Consume Service Configuration Parameters
 <table class="data-table"><tbody>
 <tr>
 <th>Name</th>
@@ -56,7 +61,7 @@
 <td>topic</td><td>Topic to be used by the service.</td><td>string</td><td>kafka-monitor-topic</td><td></td><td>low</td></tr>
 </tbody></table>
 
-# Topic Management Service Parameters
+## Topic Management Service Parameters
 
 <table class="data-table"><tbody>
 <tr>
@@ -85,7 +90,7 @@
 <td>topic-management.topicFactory.class.name</td><td>The name of the class used to create topics.  This class must implement com.linkedin.kmf.topicfactory.TopicFactory.</td><td>string</td><td>com.linkedin.kmf.topicfactory.DefaultTopicFactory</td><td></td><td>low</td></tr>
 </tbody></table>
 
-# Jetty Service Config
+## Jetty Service Config
 <table class="data-table"><tbody>
 <tr>
 <th>Name</th>
@@ -99,7 +104,7 @@
 <td>jetty.port</td><td>Port to be used by the Jetty service.</td><td>int</td><td>8000</td><td></td><td>low</td></tr>
 </tbody></table>
 
-# Default Metrics Reporter Service Parameters
+## Default Metrics Reporter Service Parameters
 
 <table class="data-table"><tbody>
 <tr>
