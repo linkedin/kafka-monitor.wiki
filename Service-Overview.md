@@ -1,3 +1,7 @@
+The most flexible way to start kafka-monitor is to run kafka-monitor-start.sh with a config file, which allows you to instantiate multiple Service or App that are already implemented in Kafka Monitor and tune their configs to monitor your clusters. See here for an example config file.
+
+In this section we introduce some Service classes that have been implemented in Kafka Monitor. See [[Service Configuration]] for their configs.
+
 ## ProduceService
 ProduceService produces messages at regular interval to each partition of a given topic. The topic should be created in advance, and its partition number should ideally be multiple of the broker number in the cluster. By producing messages at regular interval, ProduceService is able to measure the availability of produce service provided by Kafka as a fraction number.  Furthermore, the message payload contains incremental integers and timestamp, which can be used by the ConsumeService to measure e.g., end-to-end latency and message loss.
 
