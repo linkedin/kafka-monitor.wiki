@@ -7,9 +7,9 @@ This wiki contains information about the design and usage of Kafka Monitor. Plea
 1. [[Motivation]]  
 2. [[Design Overview]]  
 3. Service Modules
-* [[Service Overview]] 
-* [[Service Configuration]]
+   * [[Service Overview]] 
+   * [[Service Configuration]]
 4. App Modules
-* [[App Overview]] 
-* [[App Configuration]]
+   * [[App Overview]] 
+   * [[App Configuration]]
 5. [[Future Work]]
