@@ -1,1 +1,1 @@
-Kafka Monitor: https://github.com/linkedin/kafka-monitor/
+Kafka Monitor (KMF): https://github.com/linkedin/kafka-monitor/
