@@ -9,3 +9,4 @@ Users should have the ability to schedule custom actions (e.g. broker bounce, br
 
 ### Automatic cluster deployment
 Another future work is to provide capability to deploy kafka cluster using Apache Kafka with the user-specified git hash value. This allows us to automatically test a range of kafka commits to capture bugs that may be missed by Apache Kafka's unit tests or system tests.
+
