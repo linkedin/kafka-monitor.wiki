@@ -21,7 +21,7 @@ letting it run against a test cluster over a prolonged duration of time.
 
 It is important for users to be able to monitor the availability and
 performance of its service. We can monitor Kafka server’s operation by reading
-its JMX metrics or tracking CPU/memory/network usage on the hosts. But
+its JMX metrics or tracking CPU, memory, and network usage on the hosts. But
 currently there is no easy way to monitor Kafka from user’s perspective, e.g.
 end-to-end latency or service availability. Doing so requires modification of
 client application to do extra work, which may have undesirable performance
