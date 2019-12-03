@@ -1,4 +1,4 @@
-The most flexible way to start kafka-monitor is to run `kafka-monitor-start.sh` with a config file, which allows you to instantiate multiple Service or App that are already implemented in Kafka Monitor and tune their configs to monitor your clusters. See [here](https://github.com/linkedin/kafka-monitor/blob/master/config/kafka-monitor.properties) for an example config file.
+The most flexible way to start Kafka Monitor is to run `kafka-monitor-start.sh` with a config file, which allows you to instantiate multiple Service or App that are already implemented in Kafka Monitor and tune their configs to monitor your clusters. See [here](https://github.com/linkedin/kafka-monitor/blob/master/config/kafka-monitor.properties) for an example config file.
 
 In this section we list the configurations of the App classes that have been implemented in Kafka Monitor.
 
