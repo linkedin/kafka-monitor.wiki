@@ -1,0 +1,1 @@
+For `inquiries` or `issues`: https://github.com/linkedin/kafka-monitor/issues/new
