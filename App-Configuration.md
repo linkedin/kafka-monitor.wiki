@@ -9,7 +9,7 @@ SingleClusterMonitor directly passes configs to ProduceService and ConsumeServic
 ## Configure ProduceService and ConsumeService in Different JVMs
 ![Separate JVMs](https://camo.githubusercontent.com/aa136fd237e080f84f48e05302ce3e6ad163df9e/68747470733a2f2f73637265656e73686f742e636c69636b2f323031382d31302d32325f31302d31382d32315f6f347131672e706e67)
 
-Here's an example config that just runs the ConsumeService :
+Here's an example config that just runs the ConsumeService. Please include `produce-service` in combination with the following for the metrics to work:
 ```json
 "consume-service": {
     "class.name": "com.linkedin.kmf.services.ConsumeService",
