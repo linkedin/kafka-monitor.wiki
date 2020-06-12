@@ -3,6 +3,9 @@ useful.
 
 ### Mmonitoring Effects of Metadata changes within the Cluster
 For example, how long does it take for leadership information to propagate to every broker in the cluster?
+1. Topic creation and deletion?
+2. ACLs propagation?
+3. Partition expansion?
 
 ### Integration with Graphite and similar frameworks
 It is useful for users to be able to view all Kafka-related metrics from one web service in their organization. Graphite is one of the most popular open source solutions that allow users to store metrics and view metrics as time-series graphs. We plan to improve the existing DefaultMetricsReporterService so that users can export Kafka Monitor metrics to Graphite and other metrics storage services that they choose.
