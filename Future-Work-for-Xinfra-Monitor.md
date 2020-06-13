@@ -1,7 +1,7 @@
 Here are a few things that we plan to work on to make Xinfra Monitor more
 useful.
 
-### Monitoring Effects of Metadata changes within the Cluster
+### Monitoring Effects of Metadata Changes within the Cluster
 For example, how long does it take for leadership information to propagate to every broker in the cluster?
 1. Topic creation and deletion?
 2. ACLs propagation?
