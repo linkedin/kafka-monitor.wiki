@@ -1,6 +1,6 @@
-## Welcome to the Kafka Monitor wiki!
+## Welcome to the Xinfra Monitor wiki!
 
-This Wiki contains information about the design and usage of Kafka Monitor. Please let us know if you notice something out of date, or fix it yourself if you can.
+This Wiki contains information about the design and usage of Xinfra Monitor. Please let us know if you notice something out of date, or fix it yourself if you can.
 
 ## Contents:
 
