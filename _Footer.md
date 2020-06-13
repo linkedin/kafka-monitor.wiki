@@ -1,1 +1,1 @@
-Kafka Monitor (KMF): https://github.com/linkedin/kafka-monitor/
+Xinfra Monitor (KMF): https://github.com/linkedin/kafka-monitor/
