@@ -12,7 +12,7 @@ This Wiki contains information about the design and usage of Xinfra Monitor. Ple
 4. App Modules
    * [[App Overview]] 
    * [[App Configuration]]
-5. [[Future Work for Xinfra Monitor]]
+5. [[Roadmap for Xinfra Monitor]]
 
 
 
