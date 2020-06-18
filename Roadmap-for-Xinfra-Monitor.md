@@ -1,11 +1,18 @@
-Here are a few things that we plan to work on to make Xinfra Monitor more
+Here are a few things in the roadmap that we plan to work on to make Xinfra Monitor more
 useful.
 
-### Monitoring Effects of Metadata Changes within the Cluster
+### Monitoring the Full Propagation of Topic Creations and Deletions within the Cluster
+For example, how long does it take for the new topic data and metadata information to propagate to every broker in the cluster?
+Priority: FY Q1
+
+### Monitoring Effects of Metadata Changes within the Cluster - Partition expansion
 For example, how long does it take for leadership information to propagate to every broker in the cluster?
-1. Topic creation and deletion?
-2. ACLs propagation?
-3. Partition expansion?
+Priority: FY Q1
+
+### Monitoring Effects of Metadata Changes within the Cluster - ACLs propagation
+For example, how long does it take for the ACL metadata to be communicated to every broker in the cluster?
+Priority: FY Q1
+
 
 ### Integration with Graphite and similar frameworks
 It is useful for users to be able to view all Kafka-related metrics from one web service in their organization. Graphite is one of the most popular open source solutions that allow users to store metrics and view metrics as time-series graphs. We plan to improve the existing DefaultMetricsReporterService so that users can export Kafka Monitor metrics to Graphite and other metrics storage services that they choose.
