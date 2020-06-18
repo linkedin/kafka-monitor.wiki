@@ -3,15 +3,15 @@ useful.
 
 ### Monitoring the Full Propagation of Topic Creations and Deletions within the Cluster
 For example, how long does it take for the new topic data and metadata information to propagate to every broker in the cluster?
-Priority: FY Q1
+> Priority: FY Q1
 
 ### Monitoring Effects of Metadata Changes within the Cluster - Partition expansion
-For example, how long does it take for leadership information to propagate to every broker in the cluster?
-Priority: FY Q1
+For instance, how long does it take for leadership information to propagate to every broker in the cluster?
+> Priority: FY Q1
 
 ### Monitoring Effects of Metadata Changes within the Cluster - ACLs propagation
 For example, how long does it take for the ACL metadata to be communicated to every broker in the cluster?
-Priority: FY Q1
+> Priority: FY Q1
 
 
 ### Integration with Graphite and similar frameworks
