@@ -2,15 +2,15 @@ Here are a few things in the roadmap that we plan to work on to make Xinfra Moni
 useful.
 
 ### Monitoring the Full Propagation of Topic Creations and Deletions within the Cluster
-For example, how long does it take for the new topic data and metadata information to propagate to every broker in the cluster?
+What's the availability for and how long does it take for the new topic data and metadata information to propagate to every broker in the cluster?
 > Priority: FY Q1
 
 ### Monitoring Effects of Metadata Changes within the Cluster - Partition expansion
-For instance, how long does it take for leadership information to propagate to every broker in the cluster?
+For instance, how long does it take for leadership information of the new partitions to propagate to every broker in the cluster?
 > Priority: FY Q1
 
 ### Monitoring Effects of Metadata Changes within the Cluster - ACLs propagation
-For example, how long does it take for the ACL metadata to be communicated to every broker in the cluster?
+For example, how long does it take for the ACL metadata to be communicated/propagated to every broker in the cluster?
 > Priority: FY Q1
 
 
