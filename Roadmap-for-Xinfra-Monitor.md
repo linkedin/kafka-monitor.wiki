@@ -22,9 +22,9 @@ It is useful for users to be able to view all Kafka-related metrics from one web
 ### Various improvements to test scheduling
 Users should have the ability to schedule custom actions (e.g. broker bounce, broker hard kill) to be executed at regular interval. This can be used together with other services to make assertions (e.g. no message loss, no message reorder) about Kafka's performance under a variety of scenarios. This can be deployed your private kafka cluster to test Kafka's performance and fault tolerance.
 
-> This is outside of the scope of the Xinfra Monitor. Perhaps more applicable to Cruise Control. It's impossible to know when it's safe to do these things unless there is all the data that Cruise Control has.
+> This is a possibility for other services to implement (or Xinfra Monitor). Perhaps it's more applicable to Cruise Control. It's hard to know when it's safe to do these things unless there is all the data that Cruise Control has.
 
 ### Automatic cluster deployment
 Another future work is to provide capability to deploy Kafka cluster using Apache Kafka with the user-specified git hash value. This allows us to automatically test a range of Kafka commits to capture bugs that may be missed by Apache Kafka's unit tests or system tests.
 
-> This is outside of the scope of the Xinfra Monitor. Perhaps more applicable to Cruise Control. It's impossible to know when it's safe to do these things unless there is all the data that Cruise Control has.
+> This is could be implemented in external services other than Xinfra Monitor, including Cruise Control. It's difficult to know when it's safe to do these things unless there is all the data that Cruise Control has.
